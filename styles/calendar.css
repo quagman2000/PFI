@@ -1,0 +1,77 @@
+.calendar {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+
+    .month {
+        border: 3px solid rgb(185, 185, 185);
+        margin: var(--gap);
+
+        .monthName {
+            margin: var(--gap);
+            text-align: center;
+            font-size: 1.2em;
+            font-weight: bolder;
+            font-family: sans-serif;
+        }
+
+        .days {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+        }
+
+        .weekday {
+            font-weight: bold;
+            font-size: 0.8em;
+            text-align: center;
+            font-family: sans-serif;
+            margin-bottom: var(--gap);
+        }
+
+        .day {
+            text-align: right;
+            margin: 3px;
+        }
+
+        .special {
+            color: rgb(0, 101, 244);
+            cursor: pointer;
+            position: relative;
+        }
+
+        .tooltip {
+            visibility: hidden;
+            z-index: 1;
+            position: absolute;
+            border: 3px solid gainsboro;
+            background-color: white;
+            padding: 2px;
+            left: 32px;
+            width: max-content;
+            color: black;
+        }
+
+        .special:hover .tooltip {
+            visibility: visible
+        }
+
+    }
+
+}
+
+@media screen and (max-width:1000px) {
+    .calendar {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    @media screen and (max-width:800px) {
+        .calendar {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        @media screen and (max-width:500px) {
+            .calendar {
+                grid-template-columns: 1fr;
+            }
+        }
+    }
+}

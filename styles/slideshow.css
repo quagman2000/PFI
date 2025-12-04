@@ -1,0 +1,34 @@
+.fading {
+    animation: fading 8s infinite;
+}
+
+@keyframes fading {
+    0% {
+        opacity: 0
+    }
+
+    20% {
+        opacity: 1
+    }
+
+    80% {
+        opacity: 1
+    }
+
+    100% {
+        opacity: 0
+    }
+}
+
+.slideshow {
+    margin: auto;
+}
+
+.slide {
+    width: 100%;
+}
+
+img {
+    max-height: 80vh;
+    min-height: 20vh;
+}
